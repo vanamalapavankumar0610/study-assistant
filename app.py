@@ -3,7 +3,7 @@ from google import genai
 from google.genai import types
 import os
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+client = genai.Client(api_key=os.getenv("GCP_API_KEY"))
 
 personalities = {
   "Friendly":
